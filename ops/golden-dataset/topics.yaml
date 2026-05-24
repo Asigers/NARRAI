@@ -1,0 +1,37 @@
+# Golden regression set. Run end-to-end on every meaningful change.
+topics:
+  - id: explainer-transformers
+    topic: "How transformer models work"
+    language: en
+    duration_sec: 60
+    category: knowledge
+
+  - id: explainer-sky-blue
+    topic: "Why is the sky blue?"
+    language: en
+    duration_sec: 45
+    category: knowledge
+
+  - id: product-airpods-pro
+    topic: "AirPods Pro 3 key features for runners"
+    language: en
+    duration_sec: 60
+    category: product
+
+  - id: hot-take-llm-agents
+    topic: "Why most AI agents fail in production"
+    language: en
+    duration_sec: 75
+    category: hot-take
+
+  - id: zh-explainer-blackhole
+    topic: "黑洞为什么会吞噬光"
+    language: zh
+    duration_sec: 60
+    category: knowledge
+
+  - id: zh-product-coffee
+    topic: "手冲咖啡入门三件套怎么选"
+    language: zh
+    duration_sec: 60
+    category: product
